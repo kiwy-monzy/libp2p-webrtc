@@ -1,0 +1,27 @@
+name: moq_call
+description: Video and audio calling over Media over QUIC (MoQ) - an Android phone calling your Windows PC.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.11.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  moq_api:
+    path: packages/moq_api
+  camera: ^0.12.0
+  camera_desktop: ^2.0.0
+  record: ^5.2.0
+  flutter_soloud: ^5.3.0
+  shared_preferences: ^2.3.2
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

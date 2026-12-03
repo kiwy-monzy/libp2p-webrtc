@@ -1,0 +1,14 @@
+name: moq_api
+description: Vendored idiomatic Dart and Flutter API for Media over QUIC (source moq-dev/moq, MIT licensed).
+version: 0.1.0
+publish_to: none
+homepage: https://github.com/moq-dev/moq
+
+environment:
+  sdk: ">=3.11.0 <4.0.0"
+
+dependencies:
+  # Exact pin: this vendored wrapper source matches the generated moq_ffi 0.4.3
+  # bindings, whose build hook downloads the matching prebuilt native library
+  # (Android armv7/arm64/x86_64 and Windows x86_64 included).
+  moq_ffi: 0.4.3
